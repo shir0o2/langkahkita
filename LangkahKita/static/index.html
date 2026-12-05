@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3ed">
+<title>LangkahKita — Temukan Ritmemu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="storefront">
+<div class="ticker"><span class="ticker-mark">LK / BERGERAK BERSAMA</span><span id="promo">Menyiapkan kabar terbaru...</span><a href="#koleksi">JELAJAHI <span aria-hidden="true">↗</span></a></div>
+<header class="site-header">
+  <a class="wordmark" href="#beranda" aria-label="LangkahKita beranda"><span class="logo-symbol">L<span>K</span></span><span>langkah<span class="wordmark-light">kita</span></span></a>
+  <nav class="main-nav" aria-label="Navigasi utama"><a href="#koleksi">Koleksi</a><a href="#cerita">Cerita kami</a><a href="#pesan">Pesan sepatu</a></nav>
+  <div class="header-actions"><a class="orders-link" href="#riwayat">Pesanan saya</a><span id="saya" class="profile-name"></span><button id="keluar" class="logout-button">Keluar <span aria-hidden="true">↗</span></button></div>
+</header>
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-line"></span> DIRANCANG UNTUK KEHIDUPANMU</p>
+      <h1>Temukan<br>ritme <em>langkahmu.</em></h1>
+      <p class="hero-description">Dari jalan pagi yang tenang sampai malam yang panjang. Sepatu yang nyaman untuk semua versi dirimu.</p>
+      <a class="button button-dark" href="#koleksi">JELAJAHI KOLEKSI <span aria-hidden="true">↗</span></a>
+      <div class="hero-proof"><span class="proof-mark">LK.</span><span>BUAT DI INDONESIA<br><b>Siap menemanimu ke mana saja.</b></span></div>
+    </div>
+    <div class="hero-art" aria-label="Ilustrasi sepatu LangkahKita berwarna biru">
+      <div class="hero-sun"></div>
+      <span class="hero-art-label">LANGKAHKITA<br>DROP 01 — 2026</span>
+      <svg class="hero-shoe" viewBox="0 0 780 480" role="img" aria-label="Sepatu lari biru dengan sol putih">
+        <defs><linearGradient id="upper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#86c9f1"/><stop offset=".58" stop-color="#2776b7"/><stop offset="1" stop-color="#114779"/></linearGradient><linearGradient id="sole" x1="0" x2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d7d6cd"/></linearGradient><filter id="shadow" x="-20%" y="-30%" width="150%" height="180%"><feGaussianBlur stdDeviation="12"/></filter></defs>
+        <ellipse cx="389" cy="380" rx="304" ry="32" fill="#182932" opacity=".19" filter="url(#shadow)"/>
+        <g transform="rotate(-13 390 250)">
+          <path d="M90 278c40-8 74-31 104-69l60-74c13-17 35-19 52-6l104 78c35 26 80 40 132 43l99 6c35 2 62 23 68 53l5 20H88c-22 0-36-14-34-33 2-10 13-16 36-18Z" fill="url(#upper)"/>
+          <path d="m237 150 56-18c14-4 27 0 37 10l92 72-57 55-108-77c-14-10-23-25-20-42Z" fill="#b3e0fa" opacity=".8"/>
+          <path d="M86 305c82 10 166 13 254 10 117-3 240-20 353-12 25 2 41 15 43 32 2 18-14 28-41 30-194 12-401 13-607-2-33-2-48-12-48-29 0-17 16-31 46-29Z" fill="url(#sole)"/>
+          <path d="M104 355c163 14 385 15 584 1" fill="none" stroke="#c5c5be" stroke-width="6" stroke-linecap="round"/>
+          <path d="M287 157 380 242m-115-69 94 87m-113-67 91 87" fill="none" stroke="#f9f5e8" stroke-width="9" stroke-linecap="round"/>
+          <path d="M354 182c38 5 74 14 108 31m-137-51 28-33" fill="none" stroke="#143a5c" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+          <path d="m579 263 45 3" fill="none" stroke="#d7edfa" stroke-width="8" stroke-linecap="round"/>
+        </g>
+      </svg>
+      <div class="hero-art-note"><span>01</span><span>MOVE WITH<br>YOUR OWN RHYTHM</span></div>
+      <div class="hero-stamp">LANGKAH<br>LEBIH JAUH<br><span>↗</span></div>
+    </div>
+    <a class="scroll-hint" href="#koleksi"><span>GULIR UNTUK MELIHAT</span><b aria-hidden="true">↓</b></a>
+  </section>
+
+  <section class="marquee-band" aria-label="Nilai LangkahKita"><div>GERAK ADALAH MILIKMU <span>✳</span> LANGKAH KECIL, CERITA BESAR <span>✳</span> DIBUAT UNTUK BERGERAK <span>✳</span> </div></section>
+
+  <section id="koleksi" class="collection-section">
+    <div class="section-heading">
+      <div><p class="eyebrow">PILIH TEMAN JALANMU</p><h2>Temukan <em>pasanganmu.</em></h2></div>
+      <p class="section-intro">Dibuat untuk hari-hari yang berbeda.<br>Temukan yang paling terasa seperti kamu.</p>
+    </div>
+    <div id="filter-koleksi" class="filter-list" aria-label="Filter koleksi"></div>
+    <div id="daftar" class="product-grid" aria-live="polite"></div>
+  </section>
+
+  <section id="cerita" class="story-section">
+    <div class="story-art"><div class="story-art-circle">MOVE<br>YOUR<br>OWN<br>WAY<span>✳</span></div><div class="story-art-index">LK / 01<br>BUAT DI INDONESIA</div></div>
+    <div class="story-copy"><p class="eyebrow"><span class="eyebrow-line"></span> CERITA LANGKAHKITA</p><h2>Dirancang untuk<br><em>gerak sehari-hari.</em></h2><p>Kami percaya sepatu yang baik bukan cuma soal seberapa jauh kamu berlari. Tapi soal rasa nyaman saat menjalani setiap harimu, dengan cara yang paling kamu suka.</p><a href="#pesan" class="text-link">TEMUKAN PASANGANMU <span aria-hidden="true">↗</span></a><div class="story-detail"><span>01 / 03</span><span>NYAMAN SEPANJANG HARI</span><span>✳</span></div></div>
+  </section>
+
+  <section id="pesan" class="order-section">
+    <div class="order-copy"><p class="eyebrow">SIAP MELANGKAH?</p><h2>Pesan. Pakai.<br><em>Jalani harimu.</em></h2><p>Pilih pasangan favoritmu. Kami akan menyiapkan pesananmu.</p><div class="order-perks"><span><b>01</b> Pilih koleksi favorit</span><span><b>02</b> Tentukan jumlahnya</span><span><b>03</b> Pesanan langsung diproses</span></div></div>
+    <form id="form" class="order-form">
+      <div class="form-heading"><span class="label">LANGKAH 01</span><h3>Detail pesanan</h3></div>
+      <label for="nama-pemesan">Pesanan atas nama</label><input id="nama-pemesan" name="pemesan" required maxlength="60" pattern=".*\S.*" placeholder="Nama penerima">
+      <label for="produk-pilihan">Pilih sepatu</label><select id="produk-pilihan" name="produk"></select>
+      <label for="jumlah-pilihan">Jumlah pasang</label><input id="jumlah-pilihan" name="jumlah" type="number" min="1" value="1" required>
+      <button class="button button-dark order-submit">KIRIM PESANAN <span aria-hidden="true">↗</span></button>
+      <p id="hasil" role="status" aria-live="polite"></p>
+      <p class="form-footnote">Pesanan tercatat dengan aman di database toko.</p>
+    </form>
+  </section>
+
+  <section id="riwayat" class="history-section">
+    <div class="section-heading compact-heading"><div><p class="eyebrow">SEMUA LANGKAH TERCATAT</p><h2>Pesanan <em>terbarumu.</em></h2></div><span class="label label-outline">AKUN / <span id="history-owner">CUSTOMER</span></span></div>
+    <div class="table-shell"><table><thead><tr><th>Nomor</th><th>Atas nama</th><th>Produk</th><th>Jumlah</th><th>Total</th><th>Status</th></tr></thead><tbody id="baris"></tbody></table></div>
+  </section>
+
+  <section class="network-section" id="jaringan">
+    <details><summary><span><span class="eyebrow">DI BALIK TOKO</span><b>Satu toko, beberapa jalur komunikasi.</b></span><span class="network-toggle">+</span></summary><div class="network-details"><article><span class="label">TCP / PESANAN</span><h3>Terhubung dan terkonfirmasi.</h3><p>Data pesanan diteruskan ke layanan pesanan melalui koneksi TCP, lalu disimpan bersama stok ke database SQLite.</p></article><article><span class="label label-muted">UDP / INFO PROMO</span><h3>Kabar singkat, langsung sampai.</h3><p>Info koleksi dikirim sebagai datagram UDP. Seperti papan kabar toko, pesan promosi dapat terlewat tanpa mengganggu pesanan.</p><p class="network-stats">Diterima <b id="diterima">0</b><span>·</span> Terlewat <b id="hilang">0</b></p></article></div></details>
+  </section>
+</main>
+<footer class="site-footer"><a class="wordmark footer-wordmark" href="#beranda"><span class="logo-symbol">L<span>K</span></span><span>langkah<span class="wordmark-light">kita</span></span></a><span>LANGKAH KECIL, CERITA BESAR.</span><span>© 2026 LANGKAHKITA / MEREK FIKTIF</span></footer>
+<script src="umum.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

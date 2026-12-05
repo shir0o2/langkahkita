@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e8e6dd">
+<title>Masuk — LangkahKita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-login">
+<aside class="login-showcase">
+  <a class="wordmark" href="/login"><span class="logo-symbol">L<span>K</span></span><span>langkah<span class="wordmark-light">kita</span></span></a>
+  <div class="login-orbit"></div>
+  <svg class="login-shoe" viewBox="0 0 780 480" role="img" aria-label="Ilustrasi sepatu LangkahKita">
+    <defs><linearGradient id="login-upper" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b8dcef"/><stop offset=".58" stop-color="#438bae"/><stop offset="1" stop-color="#244f62"/></linearGradient></defs>
+    <ellipse cx="389" cy="380" rx="304" ry="32" fill="#182932" opacity=".16"/>
+    <g transform="rotate(-13 390 250)"><path d="M90 278c40-8 74-31 104-69l60-74c13-17 35-19 52-6l104 78c35 26 80 40 132 43l99 6c35 2 62 23 68 53l5 20H88c-22 0-36-14-34-33 2-10 13-16 36-18Z" fill="url(#login-upper)"/><path d="m237 150 56-18c14-4 27 0 37 10l92 72-57 55-108-77c-14-10-23-25-20-42Z" fill="#c9e5ed" opacity=".75"/><path d="M86 305c82 10 166 13 254 10 117-3 240-20 353-12 25 2 41 15 43 32 2 18-14 28-41 30-194 12-401 13-607-2-33-2-48-12-48-29 0-17 16-31 46-29Z" fill="#faf9f4"/><path d="M104 355c163 14 385 15 584 1" fill="none" stroke="#c5c5be" stroke-width="6" stroke-linecap="round"/><path d="M287 157 380 242m-115-69 94 87m-113-67 91 87" fill="none" stroke="#f9f5e8" stroke-width="9" stroke-linecap="round"/></g>
+  </svg>
+  <div class="login-showcase-copy"><p class="eyebrow"><span class="eyebrow-line"></span> SENANG KAMU KEMBALI</p><h1>Langkah baru.<br><em>Hari yang sama.</em></h1><p>Masuk untuk menemukan koleksi pilihanmu dan mengikuti setiap pesanan.</p></div>
+  <div class="login-showcase-foot"><span>BUAT DI INDONESIA / 2026</span><span>LANGKAH KECIL, CERITA BESAR.</span></div>
+</aside>
+<main class="login-panel">
+  <div class="kotak-login">
+    <a class="wordmark login-mobile-mark" href="/login"><span class="logo-symbol">L<span>K</span></span><span>langkah<span class="wordmark-light">kita</span></span></a>
+    <h2 id="judul">Masuk sebagai Customer</h2>
+    <p class="login-subtitle">Selamat datang. Masuk untuk melanjutkan.</p>
+    <div class="pilihan" role="group" aria-label="Pilih jenis akun">
+      <button type="button" data-peran="customer" aria-pressed="true">Customer</button>
+      <button type="button" data-peran="admin" aria-pressed="false">Admin</button>
+    </div>
+    <form id="login">
+      <label>Nama pengguna <input name="username" required autocomplete="username" placeholder="Masukkan nama akun"></label>
+      <label>Kata sandi <input name="sandi" type="password" required autocomplete="current-password" placeholder="Masukkan kata sandi"></label>
+      <button class="button button-dark tombol" id="kirim">Masuk <span aria-hidden="true">↗</span></button>
+    </form>
+    <p id="galat" role="alert"></p>
+    <button type="button" id="ganti-mode">Belum punya akun? Daftar</button>
+    <p class="catatan" id="demo"></p>
+  </div>
+</main>
+<script src="login.js"></script>
+</body>
+</html>

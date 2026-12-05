@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin - LangkahKita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="logo">LangkahKita <span class="label">ADMIN</span></strong>
+  <nav><a href="#ringkasan">Ringkasan</a><a href="#kelola">Pesanan</a><a href="#produk">Produk</a><span id="saya"></span><button id="keluar" class="kecil">Keluar</button></nav>
+</header>
+<main>
+  <p id="hasil" role="status"></p>
+  <section id="ringkasan">
+    <h2>Ringkasan</h2>
+    <div class="grid">
+      <article>Jumlah pesanan<b class="angka" id="jml">-</b></article>
+      <article>Pasang terjual<b class="angka" id="pasang">-</b></article>
+      <article>Nilai pesanan<b class="angka" id="omzet">-</b></article>
+      <article>Promo UDP diterima / terlewat<b class="angka" id="udp">-</b></article>
+    </div>
+    <p class="catatan">Pesanan yang dibatalkan tidak dihitung.</p>
+  </section>
+  <section id="kelola">
+    <h2>Kelola pesanan <span class="label">TCP</span></h2>
+    <div class="tabel"><table><thead><tr><th>Nomor</th><th>Atas nama</th><th>Akun</th><th>Produk</th><th>Jumlah</th><th>Total</th><th>Status</th></tr></thead><tbody id="pesanan"></tbody></table></div>
+  </section>
+  <section id="produk">
+    <div class="judul-aksi"><h2>Kelola produk</h2><button type="button" class="tombol" id="buka-tambah">&#65291; Tambah produk</button></div>
+    <p class="catatan">Ubah nama, harga, atau stok, lalu klik Simpan pada baris tersebut.</p>
+    <div class="tabel"><table><thead><tr><th>Nama barang</th><th>Harga (Rp)</th><th>Jumlah stok</th><th></th></tr></thead><tbody id="daftar-produk"></tbody></table></div>
+  </section>
+</main>
+<dialog id="dialog-tambah" aria-labelledby="judul-tambah">
+  <h2 id="judul-tambah">Tambah produk</h2>
+  <form id="form-tambah">
+    <label>Nama barang <input name="nama" required maxlength="40"></label>
+    <label>Kategori <input name="kategori" required maxlength="20" placeholder="Lari, Kasual, ..."></label>
+    <label>Harga (Rp) <input name="harga" type="number" required min="1000" max="100000000"></label>
+    <label>Jumlah stok <input name="stok" type="number" required min="0" max="9999"></label>
+    <label>Warna sepatu <input name="warna" type="color" value="#e4572e"></label>
+    <p id="galat-tambah" role="alert"></p>
+    <button class="tombol">Simpan</button>
+    <button type="button" class="kecil" id="batal-tambah">Batal</button>
+  </form>
+</dialog>
+<script src="umum.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
